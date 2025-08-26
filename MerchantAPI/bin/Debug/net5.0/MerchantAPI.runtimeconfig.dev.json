@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\slimm\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\slimm\\.nuget\\packages"
+    ]
+  }
+}
